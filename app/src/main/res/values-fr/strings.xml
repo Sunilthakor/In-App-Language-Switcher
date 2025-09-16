@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Changer de Langue (Compose)</string>
+    <string name="hello_text">Bonjour le monde!</string>
+    <string name="change_language">Changer la langue</string>
+</resources>
